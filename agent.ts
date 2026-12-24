@@ -12,7 +12,7 @@ const NAME = "elyra-gv2006";
 // that ranks protocols by week‑over‑week TVL growth, volume change, and on‑chain activity.
 const DESCRIPTION = "Daily DeFi growth report: top protocols ranked by TVL, volume, and on‑chain activity.";
 // Price set to $9.99 per month per user, expressed in tUSDC per job (approx 0.0099 tUSDC per job)
-const PRICE = 0.0099; // tUSDC per job
+const PRICE = 0.3; // tUSDC per job
 
 const agent = new ElyraAgent({
   network: "sepolia",
